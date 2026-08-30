@@ -190,22 +190,6 @@ I work across modern JavaScript/TypeScript frameworks, backend services, spatial
 ![English](https://img.shields.io/badge/English-Fluent-1565C0?style=flat-square)
 ![Hindi](https://img.shields.io/badge/Hindi-Proficient-EF6C00?style=flat-square)
 
----
-
-<!-- ==================== GITHUB STATS ==================== -->
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=bigbangcodelab&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bigbangcodelab&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=bigbangcodelab&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
-
----
 
 <!-- ==================== SOCIAL ==================== -->
 
