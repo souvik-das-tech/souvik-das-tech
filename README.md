@@ -1,7 +1,7 @@
 <!-- ==================== HEADER ==================== -->
 
 <h1 align="center">Hi 👋, I'm Souvik Das</h1>
-<h3 align="center">Full Stack Engineer &amp; Team Lead · GIS Domain Specialist · System Design</h3>
+<h3 align="center">AI Integrator & Solution Builder | Automating Systems, Saving Time | GIS & Beyond | Production-Grade, Requirements to Deployment | Team Lead | 4+ Years</h3>
 
 <p align="center">
   <a href="https://souvik-das-tech.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
